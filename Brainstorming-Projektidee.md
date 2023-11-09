@@ -1,1 +1,0 @@
-![Brainstorming_Projektidee_2023-11-09_09-09-32](uploads/87aee28454eb43ade7872f79bafaf85a/Brainstorming_Projektidee_2023-11-09_09-09-32.png)
