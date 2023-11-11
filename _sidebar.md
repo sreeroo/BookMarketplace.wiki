@@ -2,7 +2,6 @@
 
 <details>
 <summary>
-
 [Dokumentation der App](dokumentation%20der%20app)
 
 </summary>
@@ -19,7 +18,6 @@
 
 <details>
 <summary>
-
 [Dokumentation der wöchentlichen Teamgespräche](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che)
 
 </summary>
