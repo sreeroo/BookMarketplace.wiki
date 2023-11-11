@@ -17,31 +17,31 @@ Dabei sollen außerdem folgende **Rahmenbedingungen** gelten:
 
 ---
 
-Unter Berücksichtigung dessen haben wir uns nach dem Teamgespräch vom x auf eine _Bücherkreisel-App_ geeinigt.
+Unter Berücksichtigung dessen haben wir uns nach dem Teamgespräch vom [24.01.2023](https://gitlab.lrz.de/swe1_ws_2324/projects/project_14/-/wikis/Dokumentation-der-w%C3%B6chentlichen-Teamgespr%C3%A4che#anchor-24102023) und vom [30.10.2023](https://gitlab.lrz.de/swe1_ws_2324/projects/project_14/-/wikis/Dokumentation-der-w%C3%B6chentlichen-Teamgespr%C3%A4che#anchor-31102023) auf eine _Bücherkreisel-App_ geeinigt.
 
 ## Beschreibung des Produkts
 
-Die App soll hierbei ein Mittel dazu sein, dass Studenten unkompliziert Lernmaterialien oder sonstige Bücher anbieten und kostengünstig kaufen können. Da sich die Zielgruppe der App sich auf Studenten der HM beschränkt, können die Bücher weiter in fachliche Themengebiete und bestimmte Veranstaltungen kategorisiert werden. Die Literatur kann so besonders einfach an niedrigere Semester weitergegeben werden, da sie diese zwischen Semestern meist kaum verändert. 
+Die App soll hierbei ein Mittel dazu sein, dass Studenten unkompliziert Lernmaterialien oder sonstige Bücher anbieten und kostengünstig kaufen können. Da sich die Zielgruppe der App sich auf Studenten der HM beschränkt, können die Bücher weiter in fachliche Themengebiete und bestimmte Veranstaltungen kategorisiert werden. Die Literatur kann so besonders einfach an niedrigere Semester weitergegeben werden, da sie diese zwischen Semestern meist kaum verändert.
 
-Die Nutzer können  Anzeigen erstellen, welche einen Preis, Bilder, eine Beschreibung und Kontaktmöglichkeiten zum Verkäufer beinhalten. Nachdem eine Anzeige erstellt wurde kann sie gelöscht und bearbeitet werden. 
+Die Nutzer können Anzeigen erstellen, welche einen Preis, Bilder, eine Beschreibung und Kontaktmöglichkeiten zum Verkäufer beinhalten. Nachdem eine Anzeige erstellt wurde kann sie gelöscht und bearbeitet werden.
 
 Andere Nutzer können nun entweder per Zufall am Startbildschirm oder mithilfe der Suchfunktion, welche sowohl mit Freitext, als auch mit den hochschulspezifischen Kategorien arbeitet, auf eine Anzeige stoßen und sich diese anzeigen lassen.
 
 Besteht Kaufinteresse, so kann der Nutzer den Verkäufer mit den in der Anzeige stehenden Möglichkeiten kontaktieren. Nachdem eine Kaufvereinbarung getroffen worden, kann der Verkäufer den Artikel als reserviert markieren, um anderen Nutzern zu anzuzeigen, dass es zwar einen Käufer für diesen Artikel gibt, die Übergabe jedoch noch nicht stattfand.
 
-Nachdem der Artikel verkauft wurde, löscht der Verkäufer selbstständig die Anzeige. 
+Nachdem der Artikel verkauft wurde, löscht der Verkäufer selbstständig die Anzeige.
 
 ## MVP
 
-Das Minimum Viable Project besteht in diesem Fall aus der Möglichkeit, Anzeigen zu erstellen, zu bearbeiten und zu löschen. Außerdem muss eine (Freitext-)Suchfunktion implementiert werden, mit der potenzielle Käufer nach einem Buch suchen können. 
+Das Minimum Viable Project besteht in diesem Fall aus der Möglichkeit, Anzeigen zu erstellen, zu bearbeiten und zu löschen. Außerdem muss eine (Freitext-)Suchfunktion implementiert werden, mit der potenzielle Käufer nach einem Buch suchen können.
 
-Dieses MVP kann um folgende Funktionalitäten erweitert werden: 
+Dieses MVP kann um folgende Funktionalitäten erweitert werden (festgelegt am [07.11.2023](https://gitlab.lrz.de/swe1_ws_2324/projects/project_14/-/wikis/Dokumentation-der-w%C3%B6chentlichen-Teamgespr%C3%A4che#anchor-07112023)):
 
-* **Benutzerkonten**: Bessere Verwaltung und Übersicht der Anzeigen und Kontaktanfragen 
+* **Benutzerkonten**: Bessere Verwaltung und Übersicht der Anzeigen und Kontaktanfragen
   * _Bewerten von Benutzern_: Kann Betrug vorbeugen
   * _Chatfunktion_: Erleichtert Kommunikation
   * _Statistik über alle veröffentlichen Anzeigen_
-* **Suchfunktion**: 
+* **Suchfunktion**:
   * _Standortbasierte Suche_
   * _Erweiterung um Kategorien_
   * _Möglichkeit, Artikel zu reservieren_
@@ -50,14 +50,16 @@ Dieses MVP kann um folgende Funktionalitäten erweitert werden:
 * **Tutorial beim ersten Öffnen der App**
 
 ---
---- 
+
+---
 
 # Figma Design
 
 TODO
 
 ---
---- 
+
+---
 
 # CRUD-Funktionalität
 
@@ -68,7 +70,8 @@ TODO
 TODO
 
 ---
---- 
+
+---
 
 # UML
 
