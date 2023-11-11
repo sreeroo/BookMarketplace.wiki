@@ -2,9 +2,19 @@
 
 # 10.10.2023
 
+- Erstes Einrichten des GitLab-Projekts
+- Eigenständiges jedes Teammitglieds an der Basisapp (#1)
+
 # 17.10.2023
 
+- Brainstorming zu Projektideen mithilfe von Mural
+**Brainstorming Mural zu Appideen**
+![Brainstorming_Projektidee_2023-11-09_09-09-32](uploads/ec5dfe7d71aea8ce2929b9c30e8b4edd/Brainstorming_Projektidee_2023-11-09_09-09-32.png)
+
 # 24.10.2023
+
+- Festlegen auf Projektidee: Bücherkreisel
+- Erstellen erster grundlegender Issues
 
 # 31.10.2023
 
