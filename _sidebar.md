@@ -28,17 +28,17 @@
 
 </summary>
 
-* [10.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#10-10-2023)
-* [17.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#17-10-2023)
-* [24.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#24-10-2023)
-* [31.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#31-10-2023)
-* [07.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#07-11-2023)
-* [14.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#14-11-2023)
-* [21.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#21-11-2023)
-* [28.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#28-11-2023)
-* [05.12.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#05-12-2023)
-* [12.12.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#12-12-2023)
-* [19.12.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#19-12-2023)
-* [09.01.2024](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#09-01-2024)
+* [10.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-10102023)
+* [17.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-17102023)
+* [24.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-24102023)
+* [31.10.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-31102023)
+* [07.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-07112023)
+* [14.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-14112023)
+* [21.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-21112023)
+* [28.11.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-28112023)
+* [05.12.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-05122023)
+* [12.12.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-12122023)
+* [19.12.2023](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-19122023)
+* [09.01.2024](dokumentation%20der%20w%C3%B6chentlichen%20teamgespr%C3%A4che#anchor-09012024)
 </details>
 
