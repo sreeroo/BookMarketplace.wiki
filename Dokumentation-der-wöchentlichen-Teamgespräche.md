@@ -7,18 +7,30 @@
 
 # 17.10.2023
 
-- Brainstorming zu Projektideen mithilfe von Mural
-**Brainstorming Mural zu Appideen**
-![Brainstorming_Projektidee_2023-11-09_09-09-32](uploads/ec5dfe7d71aea8ce2929b9c30e8b4edd/Brainstorming_Projektidee_2023-11-09_09-09-32.png)
 
 # 24.10.2023
 
-- Festlegen auf Projektidee: Bücherkreisel
-- Erstellen erster grundlegender Issues
+- Brainstorming zu Projektideen mithilfe von Mural
+
+**Brainstorming Mural zu Appideen**
+![Brainstorming_Projektidee_2023-11-09_09-09-32](uploads/ec5dfe7d71aea8ce2929b9c30e8b4edd/Brainstorming_Projektidee_2023-11-09_09-09-32.png)
 
 # 31.10.2023
 
+- Festlegen auf Projektidee: Bücherkreisel
+- Erstellen erster grundlegender Issues
+  - 
 # 07.11.2023
+
+- Brainstorming zu Funktionen der App mithilfe von Mural
+**Brainstorming Mural zu Funktionen der App**
+![Funktionalität_Bücherkreisel_2023-11-07_11-56-02](uploads/664cd2ca7b3777be77b8b3b33302a4cb/Funktionalität_Bücherkreisel_2023-11-07_11-56-02.png)
+
+- Erstellen des ersten Sprints: 
+  - Initialisierung des Projekts
+  - Erstellen des Wikis
+  - Einrichten des Scrum Boards
+  - Festlegen erster Konzepte zur Arbeit am Projekt)
 
 # 14.11.2023
 
