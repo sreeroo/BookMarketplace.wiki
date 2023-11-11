@@ -16,9 +16,9 @@
 
 <details>
 <summary>
-[Dokumentation der wöchentlichen Teamgespräche](dokumentation der woechentlichen teamgespraeche)
+[Dokumentation der wöchentlichen Teamgespräche](dokumentation der wöchentlichen teamgespräche)
 
 </summary>
 
-* [10.11.2023](dokumentation der woechentlichen teamgespraeche#10-11-2023)
+* [10.11.2023](dokumentation der wöchentlichen teamgespräche#10-11-2023)
 </details>
