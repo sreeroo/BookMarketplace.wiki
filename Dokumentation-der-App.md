@@ -49,9 +49,15 @@ Dieses MVP kann um folgende Funktionalitäten erweitert werden:
 * **Benachrichtigungen**
 * **Tutorial beim ersten Öffnen der App**
 
+---
+--- 
+
 # Figma Design
 
 TODO
+
+---
+--- 
 
 # CRUD-Funktionalität
 
@@ -60,6 +66,9 @@ TODO
 ## Grobkonzept API
 
 TODO
+
+---
+--- 
 
 # UML
 
