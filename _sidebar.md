@@ -2,8 +2,13 @@
 
 <details>
 <summary>
-[Dokumentation der App](dokumentation%20der%20app)
+[Benutzeranleitung](benutzeranleitung)
+</summary>
+</details>
 
+<details>
+<summary>
+[Dokumentation der App](dokumentation%20der%20app)
 </summary>
 
 * [Einführung](dokumentation%20der%20app#einf%C3%BChrung)
@@ -15,6 +20,7 @@
 * [UML](dokumentation%20der%20app#uml)
 
 </details>
+
 
 <details>
 <summary>
