@@ -1,9 +1,5 @@
 ### [Home](home)
 
-- [Hello World](hello)
-- [Foo](foo)
-- [Bar](bar)
-
----
-
-- [Sidebar](_sidebar)
+0. [Home](home)
+1. [Page 1](page-1)
+2. [Page 2](page-2)
