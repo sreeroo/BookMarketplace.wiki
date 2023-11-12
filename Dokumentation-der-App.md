@@ -63,7 +63,10 @@ TODO
 
 # CRUD-Funktionalität
 
-TODO
+* Create - Erstellen von Anzeigen durch den Benutzer
+* Read - Aufrufen der Anzeigen durch andere Benutzer
+* Update - Bearbeiten der Anzeige durch den Benutzer
+* Delete - Löschen der Anzeige durch den Benutzer
 
 ## Grobkonzept API
 
