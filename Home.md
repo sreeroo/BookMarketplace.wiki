@@ -2,26 +2,17 @@
 
 Hier im Wiki lässt sich die Dokumentation zur App an sich, der Arbeitsweise der Gruppe und den wöchentlichen Teamgesprächen finden.
 
-#### Allgemeine Organisation: 
+### Allgemeine Organisation: 
 
 * wöchentliches Board Review/ Sprint Planning
 * Kommunikation via WhatsApp Gruppe
 
 
-#### Projektplanung: 
+### Projektplanung: 
 Auf Grundlage der Teamgespräche vom [x], [x] und [x] haben wir folgende Issues/Epics/User Tasks festgelegt: 
 ...
 
-
-# Team Gewinner
-
-## Organisation
-
-- wöchentliches Board Review/ Sprint Planning
-- Kommunikation via WhatsApp Gruppe
-- Weitere Infos in der Wiki
-
-## Regeln/Zukunft
+### Regeln/Zukunft
 👥 Regel 1: Kommunikation ist der Schlüssel 💬
    Halte dich regelmäßig über den Fortschritt des Projekts auf dem Laufenden und teile aktiv Informationen mit dem Team.
 
