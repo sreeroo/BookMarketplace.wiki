@@ -23,7 +23,7 @@
 
 # 07.11.2023
 
-- Brainstorming zu Funktionen der App mithilfe von Mural 
+- Brainstorming zu Funktionen der App mithilfe von Mural
 
   ![Funktionalität_Bücherkreisel_2023-11-07_11-56-02](uploads/664cd2ca7b3777be77b8b3b33302a4cb/Funktionalit%C3%A4t_B%C3%BCcherkreisel_2023-11-07_11-56-02.png)
 - Erstellen des ersten Sprints:
@@ -33,11 +33,12 @@
   - Festlegen erster Konzepte zur Arbeit am Projekt)
 
 # 14.11.2023
+
 - Überarbeitung des Scrumboards
 - Erweiterung des Figma Designs
 - Erster Entwurf von UserStories, Epics und Tasks
-
-Zukünftiger Termin
+- Neuer Milestone %"Plan/Design für Entwicklung erstellen" erstellt: 
+  * Ziel: Legen der Grundlage, sodass ab dem nächsten Sprint mit der Implementierung begonnen werden kann
 
 # 21.11.2023
 
