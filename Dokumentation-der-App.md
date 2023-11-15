@@ -21,15 +21,17 @@ Unter Berücksichtigung dessen haben wir uns nach dem Teamgespräch vom [24.10.2
 
 ## Beschreibung des Produkts
 
-Die App soll hierbei ein Mittel dazu sein, dass Studenten unkompliziert Lernmaterialien oder sonstige Bücher anbieten und kostengünstig kaufen können. Da sich die Zielgruppe der App sich auf Studenten der HM beschränkt, können die Bücher weiter in fachliche Themengebiete und bestimmte Veranstaltungen kategorisiert werden. Die Literatur kann so besonders einfach an niedrigere Semester weitergegeben werden, da sie diese zwischen Semestern meist kaum verändert.
+Die App soll hierbei ein Mittel dazu sein, dass Studenten unkompliziert Lernmaterialien oder sonstige Bücher anbieten und kostengünstig kaufen können. Da sich die Zielgruppe der App auf Studenten der HM beschränkt, können die Bücher weiter in fachliche Themengebiete und bestimmte Veranstaltungen kategorisiert werden. Die Literatur kann so besonders einfach an niedrigere Semester weitergegeben werden, da sich diese zwischen Semestern meist kaum verändert.
 
-Die Nutzer können Anzeigen erstellen, welche einen Preis, Bilder, eine Beschreibung und Kontaktmöglichkeiten zum Verkäufer beinhalten. Nachdem eine Anzeige erstellt wurde kann sie gelöscht und bearbeitet werden.
+Die Nutzer können Anzeigen erstellen, welche einen Preis, Bilder und eine Beschreibung des Artikels sowie Kontaktmöglichkeiten zum Verkäufer beinhalten. Nachdem eine Anzeige erstellt wurde kann sie gelöscht und bearbeitet werden.
 
 Andere Nutzer können nun entweder per Zufall am Startbildschirm oder mithilfe der Suchfunktion, welche sowohl mit Freitext, als auch mit den hochschulspezifischen Kategorien arbeitet, auf eine Anzeige stoßen und sich diese anzeigen lassen.
 
 Besteht Kaufinteresse, so kann der Nutzer den Verkäufer mit den in der Anzeige stehenden Möglichkeiten kontaktieren. Nachdem eine Kaufvereinbarung getroffen worden, kann der Verkäufer den Artikel als reserviert markieren, um anderen Nutzern zu anzuzeigen, dass es zwar einen Käufer für diesen Artikel gibt, die Übergabe jedoch noch nicht stattfand.
 
 Nachdem der Artikel verkauft wurde, löscht der Verkäufer selbstständig die Anzeige.
+
+Die App soll explizit nicht als Verkaufsportal mit Zahlungsmöglichkeiten, etc. fungieren, sondern lediglich ein Ort sein, über den Verkäufer und Käufer in Kontakt treten können.
 
 ## MVP
 
@@ -63,12 +65,18 @@ TODO
 
 # CRUD-Funktionalität
 
+Als Mindestanforderung ist die Implementierung der CRUD-Funktionalität in irgend einer Form gegeben. CRUD steht hierbei für:
+
 * Create - Erstellen von Anzeigen durch den Benutzer
 * Read - Aufrufen der Anzeigen durch andere Benutzer
 * Update - Bearbeiten der Anzeige durch den Benutzer
 * Delete - Löschen der Anzeige durch den Benutzer
 
+Das Frontend soll diese Funktionalitäten auf dem Backend ausführen können und so dessen Datenbank bearbeiten können.
+
 ## Grobkonzept API
+
+Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist folgendermaßen aufgebaut: 
 
 TODO
 
