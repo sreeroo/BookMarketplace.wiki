@@ -33,6 +33,9 @@
   - Festlegen erster Konzepte zur Arbeit am Projekt)
 
 # 14.11.2023
+- Überarbeitung des Scrumboards
+- Erweiterung des Figma Designs
+- Erster Entwurf von UserStories, Epics und Tasks
 
 Zukünftiger Termin
 
