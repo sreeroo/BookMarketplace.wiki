@@ -57,7 +57,7 @@ Dieses MVP kann um folgende Funktionalitäten erweitert werden (festgelegt am [0
 
 # Figma Design
 
-TODO
+https://www.figma.com/file/CnnrUW4qxvZRPAeWlvhY4w/App?type=design&node-id=0%3A1&mode=design&t=dmkWvecUC6NNNPJd-1
 
 ---
 
