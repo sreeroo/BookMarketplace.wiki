@@ -76,9 +76,109 @@ Das Frontend soll diese Funktionalitäten auf dem Backend ausführen können und
 
 ## Grobkonzept API
 
-Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist folgendermaßen aufgebaut: 
+Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist folgendermaßen aufgebaut:
 
-TODO
+```plaintext
+/articles:
+- POST: Erstellt eine Anzeige: 
+	POST-Mapping: None (Ersterstellung)
+	Argumente: Titel, Preis, Nur Abholung/Lieferung (boolean), Beschreibung, owner (BenutzerID des Erstellers)
+	Return: article-Objekt; Code 200
+		Fehlermessage; Code 401 Unauthorized (falls nicht eingeloggt)
+	
+	POST-Mapping: /{article_id} (edit)
+	Argumente: List<Bilder>, Titel, Preis, Nur Abholung/Lieferung (boolean), Beschreibung, aktuelle Benutzer-ID (owner ist nicht veränderbar), token
+	Return: article-Objekt; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+	
+	POST-Mapping: /reserve/{article_id}
+	Argumente: Reservieren Ja/Nein, aktuelle Benutzer-ID, token
+	Return: article-Objekt; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+	
+	POST-Mapping: /delete/{article_id} (delete)
+	Argumente: aktuelle Benutzer-ID, token
+	Return: None; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+		
+- GET: 
+	GET-Mapping: NONE um alle Anzeigen zu erhalten, /{user_id} für alle Anzeigen eines bestimmten Users
+	Argumente: None
+	Return: Liste aus Article-Objekten; Code 200
+		Fehlermessage; Code 404 Not Found
+		
+/articles/search: Suchfunktion
+- GET: 
+	GET-Mapping: None
+	Argumente, alle optional (Können also leer sein): Standort, Kategorie, Abholung/Lieferung, Freitextsuche 
+	Return: Liste aus Article-Objekten; Code 200
+
+/users: Benutzerfunktion
+- GET: 
+	GET-Mapping: /{user_id} (zum Anzeigen des eigenen Profils)
+	Argumente: Aktuelle Benutzer-ID
+	Return: (Front-End)User-Objekt (ohne Passwort, mit Auth-token); Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+			
+	GET-Mapping: /{user_id}/public (zum Anzeigen eines fremden Profils innerhalb einer Anzeige)
+	Argumente: None
+	Return: Alias; Code 200
+		Fehlermessage; Code 404 Not Found
+	
+- POST: 
+	POST-Mapping: /create
+	Argumente: Alias, Email, Passwort
+	Return: (Front-End)User-Objekt (ohne Passwort); Code 200
+		Fehlermessage; Code 409 Conflict
+
+	POST-Mapping: /login 
+	Argumente: Email, Passwort
+	Return: (Front-End)User-Objekt (ohne Passwort); Code 200
+		Fehlermessage; Code 401 Unauthorized
+
+	POST-Mapping: /edit_likes/{user_id}
+	Argumente: List<int> id's_of_liked_articles, aktulle Benutzer-ID, token
+	Return: None; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+	
+	POST-Mapping: /edit_auth/{user_id}
+	Argumente: old_password, new_password, aktuelle Benutzer-ID, token
+	Return: None; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+	
+	POST-Mapping: /edit_alias/{user_id}
+	Argumente: new_alias, aktuelle Benutzer-ID, token
+	Return: None; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+	
+	POST-Mapping: /edit_email/{user_id}
+	Argumente: new_email, aktuelle Benutzer-ID, token
+	Return: None; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+	
+	POST-Mapping: /edit_pic/{user_id}
+	Argumente: neues Profilbild, aktuelle Benutzer-ID, token
+	Return: None; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+	
+	POST-Mapping: /delete/{user_id}
+	Argumente: Passwort, aktuelle Benutzer-ID, token
+	Return: None; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
+			
+
+Chatfunktion: Implementationsmethode TBD: Entweder REST-API oder XMPP/Matrix
+```
 
 ---
 
@@ -86,4 +186,19 @@ TODO
 
 # UML
 
-TODO
+## Backend
+
+**Grundaufbau Backend:**
+
+- Main-Klasse mit Applikation
+- Drei Klassen User, Article, ((Conversation)):
+- Dazu jeweils Controller und eigenes Repository
+- Static class mit Suchfunktion
+
+User: String alias, String email, String hash(pw), Long user_id, String token hash(pw x user_id)
+
+Article: List pictures, String title, String/enum Category, boolean delivery, String description, Long owner_id, boolean reserved
+
+Conversation: TBD
+
+TODO: UML generieren
