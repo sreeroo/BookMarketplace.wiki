@@ -192,6 +192,10 @@ Chatfunktion: Implementationsmethode TBD: Entweder REST-API oder XMPP/Matrix
 
 ## Backend
 
+Allgemeiner Grundaufbau: https://go.gliffy.com/go/publish/13799284
+
+![grundaufbau](uploads/e64323a289e089aa03d72aae396be477/grundaufbau.png)
+
 **Grundaufbau Backend:**
 
 - Main-Klasse mit Applikation
