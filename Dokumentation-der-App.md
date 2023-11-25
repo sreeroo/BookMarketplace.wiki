@@ -120,7 +120,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 
 /users: Benutzerfunktion
 - GET: 
-	GET-Mapping: /{user_id} (zum Anzeigen des eigenen Profils)
+	GET-Mapping: /users/{user_id} (zum Anzeigen des eigenen Profils)
 	Argumente: 
 		Body: token (purer String)
 		Request-Parameter: None
@@ -129,13 +129,13 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 			
-	GET-Mapping: /{user_id}/public (zum Anzeigen eines fremden Profils innerhalb einer Anzeige)
+	GET-Mapping: /users/{user_id}/public (zum Anzeigen eines fremden Profils innerhalb einer Anzeige)
 	Argumente: None
 	Return: {id, username, profile_picture}; Code 200
 		Fehlermessage; Code 404 Not Found
 	
 - POST: 
-	POST-Mapping: /create
+	POST-Mapping: /users/create
 	Argumente: 
 		Request-Parameter: None
 		Body: "username", "password"
@@ -150,7 +150,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 		Fehlermessage; Code 401 Unauthorized
 
 - PUT: 
-    PUT-Mapping: /edit_likes/{user_id}
+    PUT-Mapping: /users/edit_likes/{user_id}
 	Argumente: 
 		Request-Parameter: token
 		Body: List<int> id's_of_liked_articles
@@ -158,7 +158,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 
-	PUT-Mapping: /edit_auth/{user_id}
+	PUT-Mapping: /users/edit_auth/{user_id}
 	Argumente: 
 		Request-Parameter: None
 		Body: "old_password", "new_password", "token"
@@ -166,7 +166,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 	
-	PUT-Mapping: /edit_alias/{user_id}
+	PUT-Mapping: /users/edit_alias/{user_id}
 	Argumente: 
 		Request-Parameter: None
 		Body: "new_alias", "token"
@@ -175,7 +175,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 		Fehlermessage; Code 404 Not Found
 	
 	
-	PUT-Mapping: /edit_pic/{user_id}
+	PUT-Mapping: /users/edit_pic/{user_id}
 	Argumente: 
 		Request-Parameter: None
 		Body: "token", "new_picture"
@@ -184,7 +184,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 		Fehlermessage; Code 404 Not Found
 	
 - DELETE:
-	Mapping: /delete/{user_id}
+	Mapping: /users/delete/{user_id}
 	Argumente: 
 		Request-Parameter: None
 		Body: "token", "password"
