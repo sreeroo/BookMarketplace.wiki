@@ -79,10 +79,10 @@ Das Frontend soll diese Funktionalitäten auf dem Backend ausführen können und
 Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist folgendermaßen aufgebaut:
 
 ```plaintext
-/articles:
+/listings:
 - POST: Erstellt eine Anzeige: 
 	POST-Mapping: / (Ersterstellung)
-	Argumente: Titel, Preis, Nur Abholung/Lieferung (boolean), Beschreibung, owner (BenutzerID des Erstellers)
+	Argumente: title, price, offersDelivery (boolean), category, description, isReserved (boolean), user_id, location, images
 	Return: article-Objekt; Code 200
 		Fehlermessage; Code 401 Unauthorized (falls nicht eingeloggt)
 	
@@ -107,15 +107,15 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 		Fehlermessage; Code 404 Not Found
 		
 - GET: 
-	GET-Mapping: / um alle Anzeigen zu erhalten, /{user_id} für alle Anzeigen eines bestimmten Users
+	GET-Mapping: / um alle Anzeigen zu erhalten
 	Argumente: None
 	Return: Liste aus Article-Objekten; Code 200
 		Fehlermessage; Code 404 Not Found
 		
-/articles/search: Suchfunktion
+/listings/search: Suchfunktion
 - GET: 
 	GET-Mapping: /
-	Argumente, alle optional (Können also leer sein): Standort, Kategorie, Abholung/Lieferung, Freitextsuche 
+	Argumente, alle optional: minPrice, maxPrice, category, offersDelivery, searchString (Freitextsuche), isReserved, location, user_id
 	Return: Liste aus Article-Objekten; Code 200
 
 /users: Benutzerfunktion
