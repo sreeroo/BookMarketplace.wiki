@@ -37,7 +37,7 @@
 - Überarbeitung des Scrumboards
 - Erweiterung des Figma Designs
 - Erster Entwurf von UserStories, Epics und Tasks
-- Neuer Milestone %"Plan/Design für Entwicklung erstellen" erstellt: 
+- Neuer Milestone %"Plan/Design für Entwicklung erstellen" erstellt:
   * Ziel: Legen der Grundlage, sodass ab dem nächsten Sprint mit der Implementierung begonnen werden kann
 
 # 21.11.2023
@@ -46,7 +46,34 @@ Zukünftiger Termin
 
 # 28.11.2023
 
-Zukünftiger Termin
+## Retro
+
+* Beibehalten
+  * Zeit wurde größtenteils getrackt
+  * Issue Board wurde verwendet
+  * es wurde selbstständig am Projekt gearbeitet
+  * es wurde untereinander außerhalb des Praktikums viel kommuniziert (via Whatsapp)
+* Wünsche
+  * weiter den Workflow beibehalten
+  * Issue Board nochmals hervorheben (vor allem Frontend)
+* Zusammenfassung
+  * es herrscht ein ein guter Konsens
+
+## derweiliger Stand
+
+* Frontend 
+  * Navigator existiert mit Icons
+  * Basiselemente teils implementiert
+  * backend Anbindung wird derweil hinzugefügt
+  * API Schnittstellen geschrieben (aber noch nicht getestet)
+* Backend
+  * die meisten Controller (bis auf Chat) sind hinzugefügt
+  * mit Postman ertestet
+  * Schnittstellen sind definiert worden (in Postman)
+* TODOS
+  * Frontend und Backend Devs noch mehr durchmischen
+  * UML Diagramme einpflegen
+  * weiterarbeiten😉
 
 # 05.12.2023
 
