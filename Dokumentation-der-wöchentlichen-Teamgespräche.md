@@ -42,7 +42,9 @@
 
 # 21.11.2023
 
-Zukünftiger Termin
+* Neuer Milestone erstellt: https://gitlab.lrz.de/swe1_ws_2324/projects/project_14/-/milestones/5#tab-issues
+  * Implementierung der ersten Controller für das Backend (Dokumentation API siehe unter "Dokumentation der App")
+  * Erstellen der Grundkomponenten für das Frontend und erstes Implementieren der REST-API Schnittstelle
 
 # 28.11.2023
 
@@ -61,7 +63,7 @@ Zukünftiger Termin
 
 ## derweiliger Stand
 
-* Frontend 
+* Frontend
   * Navigator existiert mit Icons
   * Basiselemente teils implementiert
   * backend Anbindung wird derweil hinzugefügt
@@ -73,7 +75,7 @@ Zukünftiger Termin
 * TODOS
   * Frontend und Backend Devs noch mehr durchmischen
   * UML Diagramme einpflegen
-  * weiterarbeiten😉
+  * weiterarbeiten:wink:
 
 # 05.12.2023
 
