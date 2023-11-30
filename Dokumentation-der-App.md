@@ -202,6 +202,12 @@ Chatfunktion: Implementationsmethode TBD: Entweder REST-API oder XMPP/Matrix
 
 # UML
 
+## Stateübergreifend
+
+Es wird von diesem Datenmodell ausgegangen. Implementationen im Backend und im Frontend mögen sich unterscheiden, folgend dennoch diesen Grundzügen
+
+![image.png](uploads/d6e22ab03819146fd2bc486b258f42c0/image.png){width=238 height=187}
+
 ## Backend
 
 Allgemeiner Grundaufbau: https://go.gliffy.com/go/publish/13799284
