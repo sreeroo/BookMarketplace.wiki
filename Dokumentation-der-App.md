@@ -161,7 +161,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 	Argumente: 
 		Request-Parameter: None
 		Body: "old_password", "new_password", "token"
-	Return: new_token; Code 200
+	Return: {token} (neuer Token) ; Code 200 
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 	
