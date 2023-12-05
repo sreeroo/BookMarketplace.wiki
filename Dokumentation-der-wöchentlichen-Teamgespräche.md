@@ -79,7 +79,17 @@
 
 # 05.12.2023
 
-Zukünftiger Termin
+## Retro
+
+* Kommunikation hat geklappt
+* Unsicherheit bei Tasktracking
+* Verbesserung: Issues sollten schneller geschlossen werden und nicht so lange auf bleiben
+
+## derweiliger Stand
+
+* Funktionierendes Frontend mit Backend verknüpft
+* Tokens werden gerade eingeführt
+* alle Spaß
 
 # 12.12.2023
 
