@@ -122,7 +122,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 - GET: 
 	GET-Mapping: /users/{user_id} (zum Anzeigen des eigenen Profils)
 	Argumente: 
-		Body: token (purer String)
+		Body: token (json Format)
 		Request-Parameter: None
 		
 	Return: {id, username, profile_picture, liked_insertions}; Code 200
@@ -152,8 +152,7 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 - PUT: 
     PUT-Mapping: /users/edit_likes/{user_id}
 	Argumente: 
-		Request-Parameter: token
-		Body: List<int> id's_of_liked_articles
+		Body: {token, List<int> id's_of_liked_articles}
 	Return: None; Code 200
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
