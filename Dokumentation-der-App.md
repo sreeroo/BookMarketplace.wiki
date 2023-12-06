@@ -80,21 +80,16 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 
 ```plaintext
 /listings:
+MediaType für alle API Request bezüglich listings ist form-data, bei Request mit Bildern, multipart/form-data
 - POST: Erstellt eine Anzeige: 
 	POST-Mapping: / (Ersterstellung)
-	Argumente: title, price, offersDelivery (boolean), category, description, isReserved (boolean), user_id, location, images
+	Argumente: title, price, offersDelivery (boolean), category, description, isReserved (boolean), user_id, location, images (Liste), token
 	Return: article-Objekt; Code 200
 		Fehlermessage; Code 401 Unauthorized (falls nicht eingeloggt)
 	
 - PUT:
 	PUT-Mapping: /{article_id} (edit)
-	Argumente: List<Bilder>, Titel, Preis, Nur Abholung/Lieferung (boolean), Beschreibung, aktuelle Benutzer-ID (owner ist nicht veränderbar), token
-	Return: article-Objekt; Code 200
-		Fehlermessage; Code 401 Unauthorized
-		Fehlermessage; Code 404 Not Found
-	
-	PUT-Mapping: /reserve/{article_id}
-	Argumente: Reservieren Ja/Nein, aktuelle Benutzer-ID, token
+	Argumente: title, price, offersDelivery (boolean), category, description, isReserved (boolean), user_id (nicht veränderbar), location, images, token (nicht veränderbar)
 	Return: article-Objekt; Code 200
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
@@ -110,7 +105,6 @@ Zur Kommunikation zwischen Front- und Backend ist eine API notwendig. Diese ist 
 	GET-Mapping: / um alle Anzeigen zu erhalten
 	Argumente: None
 	Return: Liste aus Article-Objekten; Code 200
-		Fehlermessage; Code 404 Not Found
 		
 /listings/search: Suchfunktion
 - GET: 
