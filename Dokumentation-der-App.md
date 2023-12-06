@@ -203,9 +203,9 @@ Es wird von diesem Datenmodell ausgegangen. Implementationen im Backend und im F
 
 ## Allgemeiner Aufbau
 
-Allgemeiner Grundaufbau: https://go.gliffy.com/go/publish/13799284
+Allgemeiner Grundaufbau: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
-![grundaufbau](uploads/e64323a289e089aa03d72aae396be477/grundaufbau.png)
+![grundaufbau](uploads/01a5decaf0cf45d0008c8fa995b2ccd7/grundaufbau.jpg)
 
 ## Frontend
 
