@@ -199,13 +199,19 @@ Chatfunktion: Implementationsmethode TBD: Entweder REST-API oder XMPP/Matrix
 
 Es wird von diesem Datenmodell ausgegangen. Implementationen im Backend und im Frontend mögen sich unterscheiden, folgend dennoch diesen Grundzügen
 
-![image.png](uploads/d6e22ab03819146fd2bc486b258f42c0/image.png){width=238 height=187}
+![image.png](uploads/d6e22ab03819146fd2bc486b258f42c0/image.png){width="238" height="187"}
 
-## Backend
+## Allgemeiner Aufbau
 
 Allgemeiner Grundaufbau: https://go.gliffy.com/go/publish/13799284
 
 ![grundaufbau](uploads/e64323a289e089aa03d72aae396be477/grundaufbau.png)
+
+## Frontend
+
+TODO
+
+## Backend
 
 **Grundaufbau Backend:**
 
@@ -221,3 +227,19 @@ Article: List pictures, String title, String/enum Category, boolean delivery, St
 Conversation: TBD
 
 TODO: UML generieren
+
+---
+
+---
+
+# Dokumentation der Tests
+
+## Frontend
+
+TODO
+
+## Backend
+
+**Äquivalenzklassen und Grenzfalltests für die Benutzerfunktion:**
+
+![Äquivalenzklassen_und_Tests_Benutzer](uploads/2d809571a17e7710daaa606ecd246dc3/%C3%84quivalenzklassen_und_Tests_Benutzer.png)
