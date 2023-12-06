@@ -9,11 +9,7 @@ Hier im Wiki lässt sich die Dokumentation zur App an sich, der Arbeitsweise der
 
 
 ### Projektplanung: 
-Auf Grundlage der Teamgespräche vom [x], [x] und [x] haben wir folgende Issues/Epics/User Tasks festgelegt: 
-...
-
-### Issue weights
-Issues erhalten eine Gewichtung von 0 bis 100. 100 ist die höchste Priorität. Issues mit der Gewichtung 100 sind zusätzlich mit dem Urgent Label zu versehen. Issues, die mindestens im Sprint Backlog sind, müssen mit einer Gewichtung höher 0 versehen werden.
+Nach jedem wöchentlichen Teamgespräch wird der Milestone der letzten Woche abgeschlossen und ein neuer erstellt. Gleichzeitig werden auch die nächsten Issues/Tasks/Aufgaben festgelegt, die in der kommenden Woche bearbeitet werden sollen. 
 
 ### Regeln/Zukunft
 👥 Regel 1: Kommunikation ist der Schlüssel 💬
