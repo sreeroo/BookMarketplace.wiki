@@ -211,7 +211,7 @@ Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm](uploads/9582a0bd34c6b6c2c14564e57ddaadff/aktivit_tsdiagramm.jpg)
+![aktivit_tsdiagramm](uploads/117c30e4ad7bb9369c20f33db980c507/aktivit_tsdiagramm.png)
 
 ## Frontend
 
