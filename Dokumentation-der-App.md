@@ -140,25 +140,25 @@ MediaType für alle API Request bezüglich listings ist form-data, bei Request m
 	Argumente: 
 		Request-Parameter: None
 		Body: "username", "password"
-	Return: {id, token}; Code 200
+	Return: {id, token}; Code 201 Created
 		Fehlermessage; Code 409 Conflict (wenn username schon vergeben)
 
 	POST-Mapping: /login 
 	Argumente: 
 		Request-Parameter: None
 		Body: "username", "password"
-	Return: {id, token}; Code 200
+	Return: {id, token}; Code 200 OK
 		Fehlermessage; Code 401 Unauthorized
 
-- PUT: 
-    PUT-Mapping: /users/edit_likes/{user_id}
+- PATCH: 
+        PATCH-Mapping: /users/edit_likes/{user_id}
 	Argumente: 
 		Body: {token, List<int> id's_of_liked_articles}
-	Return: None; Code 200
+	Return: None; Code 204 No Content
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 
-	PUT-Mapping: /users/edit_auth/{user_id}
+	PATCH-Mapping: /users/edit_auth/{user_id}
 	Argumente: 
 		Request-Parameter: None
 		Body: "old_password", "new_password", "token"
@@ -166,20 +166,20 @@ MediaType für alle API Request bezüglich listings ist form-data, bei Request m
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 	
-	PUT-Mapping: /users/edit_alias/{user_id}
+	PATCH-Mapping: /users/edit_alias/{user_id}
 	Argumente: 
 		Request-Parameter: None
 		Body: "new_alias", "token"
-	Return: None; Code 200
+	Return: None; Code 204 No Content
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 	
 	
-	PUT-Mapping: /users/edit_pic/{user_id}
+	PATCH-Mapping: /users/edit_pic/{user_id}
 	Argumente: 
 		Request-Parameter: None
 		Body: "token", "new_picture"
-	Return: None; Code 200
+	Return: None; Code 204 No Content
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
 	
@@ -193,7 +193,6 @@ MediaType für alle API Request bezüglich listings ist form-data, bei Request m
 		Fehlermessage; Code 404 Not Found
 			
 
-Chatfunktion: Implementationsmethode TBD: Entweder REST-API oder XMPP/Matrix
 ```
 
 ---
