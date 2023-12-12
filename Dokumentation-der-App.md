@@ -93,6 +93,13 @@ MediaType für alle API Request bezüglich listings ist form-data, bei Request m
 	Return: article-Objekt; Code 200
 		Fehlermessage; Code 401 Unauthorized
 		Fehlermessage; Code 404 Not Found
+
+- PATCH:
+	PATCH-Mapping: /{article_id} (edit) (alle Parameter bis auf user_id & token sind optional)
+	Argumente: title, price, offersDelivery (boolean), category, description, isReserved (boolean), user_id (nicht veränderbar), location, images, token (nicht veränderbar)
+	Return: article-Objekt; Code 200
+		Fehlermessage; Code 401 Unauthorized
+		Fehlermessage; Code 404 Not Found
 	
 - DELETE: 
 	Mapping: /{article_id} (delete)
