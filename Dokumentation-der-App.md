@@ -198,8 +198,7 @@ Chatfunktion: Implementationsmethode TBD: Entweder REST-API oder XMPP/Matrix
 ## Stateübergreifend
 
 Es wird von diesem Datenmodell ausgegangen. Implementationen im Backend und im Frontend mögen sich unterscheiden, folgend dennoch diesen Grundzügen
-
-![dom_nemodell](uploads/92618dc7563d593b2482cbd2653ebc61/dom_nemodell.png)
+![dom_nemodell](uploads/acd6d312c9b6f49232456bed5017595b/dom_nemodell.png)
 
 ## Allgemeiner Aufbau
 
