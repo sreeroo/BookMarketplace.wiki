@@ -93,7 +93,15 @@
 
 # 12.12.2023
 
-Zukünftiger Termin
+## Retro
+
+Es herrscht eine allgemeine Vorfreude auf das Endprodukt sowie Weihnachten. Wir genießen die Zeit zusammen.
+
+## derweiliger Stand
+
+* login Prozesse funktionieren sowie basic listing Operationen (backend sowie frontend sowie verbunden)
+* Test müssen noch hinzugefügt werden (sowie die restlich geforderten Geschichten für die Abnahme)
+* heute ist alles super 🎶🎵
 
 # 19.12.2023
 
