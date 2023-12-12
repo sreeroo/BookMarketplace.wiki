@@ -212,13 +212,13 @@ Es wird von diesem Datenmodell ausgegangen. Implementationen im Backend und im F
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
-![grundaufbau](uploads/01a5decaf0cf45d0008c8fa995b2ccd7/grundaufbau.jpg)
+![grundaufbau](uploads/d0e42421e684493a1d551abc904c29d7/grundaufbau.png)
 
 ## Aktivitätsdiagramm
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm](uploads/117c30e4ad7bb9369c20f33db980c507/aktivit_tsdiagramm.png)
+![aktivit_tsdiagramm](uploads/dc797ce5317c82103fb4608278c1241d/aktivit_tsdiagramm.png)
 
 ## Frontend
 
