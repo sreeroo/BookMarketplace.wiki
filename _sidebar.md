@@ -1,3 +1,5 @@
+
+
 ### [Home](home)
 
 <details>
@@ -16,7 +18,7 @@
   * [MVP](dokumentation%20der%20app#mvp)
 * [Figma Design](dokumentation%20der%20app#figma-design)
 * [CRUD-Funktionalität](dokumentation%20der%20app#crud-funktionalit%C3%A4t)
-  * [Grobkonzept API](dokumentation%20der%20app#grobkonzept-api)
+* [Dokumentation der API](dokumentation%20der%20app#dokumentation-der-api)
 * [UML](dokumentation%20der%20app#uml)
   * [Stateübergreifend](dokumentation%20der%20app#state%C3%BCbergreifend)
   * [Allgemeiner Aufbau](dokumentation%20der%20app#allgemeiner-aufbau)
@@ -26,7 +28,6 @@
 * [Dokumentation der Tests](dokumentation%20der%20app#dokumentation-der-tests)
   * [Frontend](dokumentation%20der%20app#frontend-1)
   * [Backend](dokumentation%20der%20app#backend-1)
- 
 </details>
 
 
