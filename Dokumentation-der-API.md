@@ -78,7 +78,7 @@ Content-Length: 95
 
 #### [public](#\_public_3)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/10' -i -X GET \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -89,7 +89,7 @@ $ curl 'http://localhost:8080/users/10' -i -X GET \
 
 #### [private](#\_private_3)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/7/public' -i -X GET \
     -H 'Accept: application/json'
 ```
@@ -134,7 +134,7 @@ Content-Length: 79
 
 ### [CURL request](#\_curl_request_2)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/login' -i -X POST \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -183,7 +183,7 @@ Content-Length: 80
 
 ### [CURL request](#\_curl_request_3)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/create' -i -X POST \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -226,7 +226,7 @@ HTTP/1.1 204 No Content
 
 ### [CURL request](#\_curl_request_4)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/delete/16' -i -X DELETE \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -276,7 +276,7 @@ Content-Length: 64
 
 ### [CURL request](#\_curl_request_5)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/edit_auth/1' -i -X PATCH \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -320,7 +320,7 @@ HTTP/1.1 204 No Content
 
 ### [CURL request](#\_curl_request_6)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/edit_alias/4' -i -X PATCH \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -363,7 +363,7 @@ HTTP/1.1 204 No Content
 
 ### [CURL request](#\_curl_request_7)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/edit_pic/12' -i -X PATCH \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -406,7 +406,7 @@ HTTP/1.1 204 No Content
 
 ### [CURL request](#\_curl_request_8)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/users/edit_likes/5' -i -X PATCH \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
@@ -512,7 +512,7 @@ Content-Length: 286
 
 #### [POST](#\_post_3)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/listings' -i -X POST \
     -H 'Content-Type: multipart/form-data' \
     -F 'images=)]'
@@ -520,7 +520,7 @@ $ curl 'http://localhost:8080/listings' -i -X POST \
 
 #### [POST](#\_post_4)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/listings/2' -i -X PUT \
     -H 'Content-Type: multipart/form-data' \
     -F 'images=)]'
@@ -581,7 +581,7 @@ Content-Length: 283
 
 ### [CURL request](#\_curl_request_10)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/listings/search?location=M%C3%BCnchen&searchString=Beschreibung' -i -X GET \
     -H 'Accept: application/json'
 ```
@@ -624,7 +624,7 @@ HTTP/1.1 204 No Content
 
 ### [CURL request](#\_curl_request_11)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/listings/1' -i -X PATCH \
     -d 'user_id=1&token=Fxb9JoPwo9RA7iq7YuVmJwnJgXlDR_Iqau4tThN6EPA%3D&title=PatchTitel'
 ```
@@ -661,7 +661,7 @@ Content-Length: 283
 
 ### [CURL request](#\_curl_request_12)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/listings/search?location=M%C3%BCnchen&searchString=Beschreibung' -i -X GET \
     -H 'Accept: application/json'
 ```
@@ -695,7 +695,7 @@ Content-Length: 32
 
 ### [CURL request](#\_curl_request_13)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/categories' -i -X GET
 ```
 
@@ -741,7 +741,7 @@ Content-Length: 283
 
 ### [CURL request](#\_curl_request_14)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/listings' -i -X GET \
     -H 'Accept: application/json'
 ```
@@ -775,7 +775,7 @@ HTTP/1.1 204 No Content
 
 ### [CURL request](#\_curl_request_15)
 
-```plaintext
+```bash
 $ curl 'http://localhost:8080/listings/1' -i -X DELETE \
     -d 'user_id=1&token=IuRjv54SkaQS_0Uq57nTAwOzSJxKamJwORaDVvxT4jw%3D'
 ```
