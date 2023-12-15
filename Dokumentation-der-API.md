@@ -21,7 +21,7 @@ Es gibt zwei Möglichkeiten, um Informationen eines Benutzers zu erhalten:
 
 #### [public](#\_public)
 
-```plaintext
+```http
 GET /users/7/public HTTP/1.1
 Accept: application/json
 Host: localhost:8080
@@ -29,7 +29,7 @@ Host: localhost:8080
 
 #### [private](#\_private)
 
-```plaintext
+```http
 GET /users/10 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -45,7 +45,7 @@ Host: localhost:8080
 
 #### [public](#\_public_2)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 124
@@ -61,7 +61,7 @@ Content-Length: 124
 
 #### [private](#\_private_2)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 95
@@ -106,7 +106,7 @@ Der Login erfolgt über eine `POST`-Request.
 
 ### [Request structure](#\_request_structure_2)
 
-```plaintext
+```http
 POST /login HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -121,7 +121,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_2)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 79
@@ -155,7 +155,7 @@ Ein neuer Benutzer wird über eine `POST`-Request erstellt.
 
 ### [Request structure](#\_request_structure_3)
 
-```plaintext
+```http
 POST /users/create HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -170,7 +170,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_3)
 
-```plaintext
+```http
 HTTP/1.1 201 Created
 Content-Type: application/json
 Content-Length: 80
@@ -205,7 +205,7 @@ $ curl 'http://localhost:8080/users/create' -i -X POST \
 
 `DELETE /users/{Benutzer-ID}`
 
-```plaintext
+```http
 DELETE /users/delete/16 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -220,7 +220,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_4)
 
-```plaintext
+```http
 HTTP/1.1 204 No Content
 ```
 
@@ -248,7 +248,7 @@ $ curl 'http://localhost:8080/users/delete/16' -i -X DELETE \
 
 `PATCH /users/edit_auth/{Benutzer-ID}`
 
-```plaintext
+```http
 PATCH /users/edit_auth/1 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -264,7 +264,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_5)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 64
@@ -299,7 +299,7 @@ $ curl 'http://localhost:8080/users/edit_auth/1' -i -X PATCH \
 
 `PATCH /users/edit_alias/{Benutzer-ID}`
 
-```plaintext
+```http
 PATCH /users/edit_alias/4 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -314,7 +314,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_6)
 
-```plaintext
+```http
 HTTP/1.1 204 No Content
 ```
 
@@ -342,7 +342,7 @@ $ curl 'http://localhost:8080/users/edit_alias/4' -i -X PATCH \
 
 `PATCH /users/edit_pic/{Benutzer-ID}`
 
-```plaintext
+```http
 PATCH /users/edit_pic/12 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -357,7 +357,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_7)
 
-```plaintext
+```http
 HTTP/1.1 204 No Content
 ```
 
@@ -385,7 +385,7 @@ $ curl 'http://localhost:8080/users/edit_pic/12' -i -X PATCH \
 
 `PATCH /users/edit_likes/{Benutzer-ID}`
 
-```plaintext
+```http
 PATCH /users/edit_likes/5 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -400,7 +400,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_8)
 
-```plaintext
+```http
 HTTP/1.1 204 No Content
 ```
 
@@ -436,7 +436,7 @@ Will man mit `PUT` auf eine Anzeige zugreifen, die noch nicht existiert, erstell
 
 #### [POST](#\_post)
 
-```plaintext
+```http
 POST /listings HTTP/1.1
 Content-Type: multipart/form-data; boundary=6o2knFse3p53ty9dmcQvWAIx1zInP11uCfbm
 Host: localhost:8080
@@ -450,7 +450,7 @@ Content-Disposition: form-data; name=images
 
 #### [PUT](#\_put)
 
-```plaintext
+```http
 PUT /listings/2 HTTP/1.1
 Content-Type: multipart/form-data; boundary=6o2knFse3p53ty9dmcQvWAIx1zInP11uCfbm
 Host: localhost:8080
@@ -466,7 +466,7 @@ Content-Disposition: form-data; name=images
 
 #### [POST](#\_post_2)
 
-```plaintext
+```http
 HTTP/1.1 201 Created
 Content-Type: application/json
 Content-Length: 279
@@ -488,7 +488,7 @@ Content-Length: 279
 
 #### [PUT](#\_put_2)
 
-```plaintext
+```http
 HTTP/1.1 201 Created
 Content-Type: application/json
 Content-Length: 286
@@ -551,7 +551,7 @@ Geantwortet wird mit einer Liste aus Anzeigen.
 
 `GET /listings/search?+{queries}+`
 
-```plaintext
+```http
 GET /listings/search?location=M%C3%BCnchen&searchString=Beschreibung HTTP/1.1
 Accept: application/json
 Host: localhost:8080
@@ -559,7 +559,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_10)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 283
@@ -607,7 +607,7 @@ Für `PUT` wird die selbe Syntax verwendet wie oben unter "Anzeige bearbeiten".
 
 `PATCH /listings/+{listing_id}+`
 
-```plaintext
+```http
 PATCH /listings/1 HTTP/1.1
 Content-Type: application/x-www-form-urlencoded
 Host: localhost:8080
@@ -618,7 +618,7 @@ user_id=1&token=Fxb9JoPwo9RA7iq7YuVmJwnJgXlDR_Iqau4tThN6EPA%3D&title=PatchTitel
 
 ### [Example response](#\_example_response_11)
 
-```plaintext
+```http
 HTTP/1.1 204 No Content
 ```
 
@@ -631,7 +631,7 @@ $ curl 'http://localhost:8080/listings/1' -i -X PATCH \
 
 `GET /listings/search?+{queries}+`
 
-```plaintext
+```http
 GET /listings/search?location=M%C3%BCnchen&searchString=Beschreibung HTTP/1.1
 Accept: application/json
 Host: localhost:8080
@@ -639,7 +639,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_12)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 283
@@ -678,14 +678,14 @@ Funktion wird verwendet zum Auflisten aller im Backend verfügbaren Kategorien, 
 
 `GET /categories`
 
-```plaintext
+```http
 GET /categories HTTP/1.1
 Host: localhost:8080
 ```
 
 ### [Example response](#\_example_response_13)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 32
@@ -711,7 +711,7 @@ Gibt Liste aller im Backend verfügbaren Anzeigen zurück.
 
 `GET /listings`
 
-```plaintext
+```http
 GET /listings HTTP/1.1
 Accept: application/json
 Host: localhost:8080
@@ -719,7 +719,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response_14)
 
-```plaintext
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 283
@@ -758,7 +758,7 @@ $ curl 'http://localhost:8080/listings' -i -X GET \
 
 `DELETE /listings/+{listing_id}+`
 
-```plaintext
+```http
 DELETE /listings/1 HTTP/1.1
 Content-Type: application/x-www-form-urlencoded
 Host: localhost:8080
@@ -769,7 +769,7 @@ user_id=1&token=IuRjv54SkaQS_0Uq57nTAwOzSJxKamJwORaDVvxT4jw%3D
 
 ### [Example response](#\_example_response_15)
 
-```plaintext
+```http
 HTTP/1.1 204 No Content
 ```
 
