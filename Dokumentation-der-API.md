@@ -1,29 +1,25 @@
-# Dokumentation der Api
-
-Table of Contents
-
 [[_TOC_]]
 
-## [Benutzerfunktion](#\_benutzerfunktion)
+# [Benutzerfunktion](#\_benutzerfunktion)
 
-### [Benutzerinformationen anzeigen](#userinfo)
+## [Benutzerinformationen anzeigen](#userinfo)
 
 Es gibt zwei Möglichkeiten, um Informationen eines Benutzers zu erhalten:
 
 * public: Profilbild, Username, ID und total_listings werden gesendet
 * private: Zusätzlich wird die Liste der von einem Benutzer geliketen Listings mitgeschickt
 
-#### [Response codes](#\_response_codes)
+### [Response codes](#\_response_codes)
 
 * 200 OK
 * 401 Unauthorized: Token ist falsch
 * 404 Not Found: Benutzer-ID wurde nicht gefunden
 
-#### [Request structure](#\_request_structure)
+### [Request structure](#\_request_structure)
 
 `GET /users/+{Benutzer-ID}+`
 
-##### [public](#\_public)
+#### [public](#\_public)
 
 ```plaintext
 GET /users/7/public HTTP/1.1
@@ -31,7 +27,7 @@ Accept: application/json
 Host: localhost:8080
 ```
 
-##### [private](#\_private)
+#### [private](#\_private)
 
 ```plaintext
 GET /users/10 HTTP/1.1
@@ -45,9 +41,9 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response)
+### [Example response](#\_example_response)
 
-##### [public](#\_public_2)
+#### [public](#\_public_2)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -63,7 +59,7 @@ Content-Length: 124
 }
 ```
 
-##### [private](#\_private_2)
+#### [private](#\_private_2)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -78,9 +74,9 @@ Content-Length: 95
 }
 ```
 
-#### [CURL request](#\_curl_request)
+### [CURL request](#\_curl_request)
 
-##### [public](#\_public_3)
+#### [public](#\_public_3)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/10' -i -X GET \
@@ -91,24 +87,24 @@ $ curl 'http://localhost:8080/users/10' -i -X GET \
 }'
 ```
 
-##### [private](#\_private_3)
+#### [private](#\_private_3)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/7/public' -i -X GET \
     -H 'Accept: application/json'
 ```
 
-### [Login](#login)
+## [Login](#login)
 
 Der Login erfolgt über eine `POST`-Request.
 
-#### [Response codes](#\_response_codes_2)
+### [Response codes](#\_response_codes_2)
 
 * 200 OK
 * 401 Unauthorized: Token ist falsch
 * 404 Not Found: Benutzer-ID wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_2)
+### [Request structure](#\_request_structure_2)
 
 ```plaintext
 POST /login HTTP/1.1
@@ -123,7 +119,7 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response_2)
+### [Example response](#\_example_response_2)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -136,7 +132,7 @@ Content-Length: 79
 }
 ```
 
-#### [CURL request](#\_curl_request_2)
+### [CURL request](#\_curl_request_2)
 
 ```plaintext
 $ curl 'http://localhost:8080/login' -i -X POST \
@@ -148,16 +144,16 @@ $ curl 'http://localhost:8080/login' -i -X POST \
 }'
 ```
 
-### [Neuen Benutzer anlegen](#newUser)
+## [Neuen Benutzer anlegen](#newUser)
 
 Ein neuer Benutzer wird über eine `POST`-Request erstellt.
 
-#### [Response codes](#\_response_codes_3)
+### [Response codes](#\_response_codes_3)
 
 * 201 Created
 * 409 Conflict: Benutzername existiert bereits
 
-#### [Request structure](#\_request_structure_3)
+### [Request structure](#\_request_structure_3)
 
 ```plaintext
 POST /users/create HTTP/1.1
@@ -172,7 +168,7 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response_3)
+### [Example response](#\_example_response_3)
 
 ```plaintext
 HTTP/1.1 201 Created
@@ -185,7 +181,7 @@ Content-Length: 80
 }
 ```
 
-#### [CURL request](#\_curl_request_3)
+### [CURL request](#\_curl_request_3)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/create' -i -X POST \
@@ -197,15 +193,15 @@ $ curl 'http://localhost:8080/users/create' -i -X POST \
 }'
 ```
 
-### [Benutzer löschen](#deleteUser)
+## [Benutzer löschen](#deleteUser)
 
-#### [Response codes](#\_response_codes_4)
+### [Response codes](#\_response_codes_4)
 
 * 204 No Content
 * 401 Unauthorized: Token und/oder Passwort ist falsch
 * 404 Not Found: Benutzer-ID wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_4)
+### [Request structure](#\_request_structure_4)
 
 `DELETE /users/{Benutzer-ID}`
 
@@ -222,13 +218,13 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response_4)
+### [Example response](#\_example_response_4)
 
 ```plaintext
 HTTP/1.1 204 No Content
 ```
 
-#### [CURL request](#\_curl_request_4)
+### [CURL request](#\_curl_request_4)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/delete/16' -i -X DELETE \
@@ -240,15 +236,15 @@ $ curl 'http://localhost:8080/users/delete/16' -i -X DELETE \
 }'
 ```
 
-### [Passwort ändern](#user-editAuth)
+## [Passwort ändern](#user-editAuth)
 
-#### [Response codes](#\_response_codes_5)
+### [Response codes](#\_response_codes_5)
 
 * 200 OK
 * 401 Unauthorized: Token und/oder Passwort ist falsch
 * 404 Not Found: Benutzer-ID wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_5)
+### [Request structure](#\_request_structure_5)
 
 `PATCH /users/edit_auth/{Benutzer-ID}`
 
@@ -266,7 +262,7 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response_5)
+### [Example response](#\_example_response_5)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -278,7 +274,7 @@ Content-Length: 64
 }
 ```
 
-#### [CURL request](#\_curl_request_5)
+### [CURL request](#\_curl_request_5)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/edit_auth/1' -i -X PATCH \
@@ -291,15 +287,15 @@ $ curl 'http://localhost:8080/users/edit_auth/1' -i -X PATCH \
 }'
 ```
 
-### [Benutzernamen ändern](#user-editalias)
+## [Benutzernamen ändern](#user-editalias)
 
-#### [Response codes](#\_response_codes_6)
+### [Response codes](#\_response_codes_6)
 
 * 204 No Content
 * 401 Unauthorized: Token und/oder Passwort ist falsch
 * 404 Not Found: Benutzer-ID wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_6)
+### [Request structure](#\_request_structure_6)
 
 `PATCH /users/edit_alias/{Benutzer-ID}`
 
@@ -316,13 +312,13 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response_6)
+### [Example response](#\_example_response_6)
 
 ```plaintext
 HTTP/1.1 204 No Content
 ```
 
-#### [CURL request](#\_curl_request_6)
+### [CURL request](#\_curl_request_6)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/edit_alias/4' -i -X PATCH \
@@ -334,15 +330,15 @@ $ curl 'http://localhost:8080/users/edit_alias/4' -i -X PATCH \
 }'
 ```
 
-### [Profilbild ändern](#user-editpic)
+## [Profilbild ändern](#user-editpic)
 
-#### [Response codes](#\_response_codes_7)
+### [Response codes](#\_response_codes_7)
 
 * 204 No Content
 * 401 Unauthorized: Token und/oder Passwort ist falsch
 * 404 Not Found: Benutzer-ID wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_7)
+### [Request structure](#\_request_structure_7)
 
 `PATCH /users/edit_pic/{Benutzer-ID}`
 
@@ -359,13 +355,13 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response_7)
+### [Example response](#\_example_response_7)
 
 ```plaintext
 HTTP/1.1 204 No Content
 ```
 
-#### [CURL request](#\_curl_request_7)
+### [CURL request](#\_curl_request_7)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/edit_pic/12' -i -X PATCH \
@@ -377,15 +373,15 @@ $ curl 'http://localhost:8080/users/edit_pic/12' -i -X PATCH \
 }'
 ```
 
-### [Favoritenliste ändern](#user-editlikes)
+## [Favoritenliste ändern](#user-editlikes)
 
-#### [Response codes](#\_response_codes_8)
+### [Response codes](#\_response_codes_8)
 
 * 204 No Content
 * 401 Unauthorized: Token und/oder Passwort ist falsch
 * 404 Not Found: Benutzer-ID wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_8)
+### [Request structure](#\_request_structure_8)
 
 `PATCH /users/edit_likes/{Benutzer-ID}`
 
@@ -402,13 +398,13 @@ Host: localhost:8080
 }
 ```
 
-#### [Example response](#\_example_response_8)
+### [Example response](#\_example_response_8)
 
 ```plaintext
 HTTP/1.1 204 No Content
 ```
 
-#### [CURL request](#\_curl_request_8)
+### [CURL request](#\_curl_request_8)
 
 ```plaintext
 $ curl 'http://localhost:8080/users/edit_likes/5' -i -X PATCH \
@@ -420,25 +416,25 @@ $ curl 'http://localhost:8080/users/edit_likes/5' -i -X PATCH \
 }'
 ```
 
-## [Anzeigenfunktion](#\_anzeigenfunktion)
+# [Anzeigenfunktion](#\_anzeigenfunktion)
 
-### [Neue Anzeige erstellen](#listing-create)
+## [Neue Anzeige erstellen](#listing-create)
 
 Zum Erstellen einer neuen Anzeige wird die `POST`-Methode verwendet.
 
 Will man mit `PUT` auf eine Anzeige zugreifen, die noch nicht existiert, erstellt `PUT` eine neue Anzeige mit der angegebenen ID.
 
-#### [Response codes](#\_response_codes_9)
+### [Response codes](#\_response_codes_9)
 
 * 201 Created
 * 204 No Content: Bei `PUT` wenn Anzeige-ID bereits existiert
 * 401 Unauthorized: User existiert nicht oder Token und/oder Passwort ist falsch
 
-#### [Request structure](#\_request_structure_9)
+### [Request structure](#\_request_structure_9)
 
 `POST /listings` oder `PUT /listings/+{listing-id}+`
 
-##### [POST](#\_post)
+#### [POST](#\_post)
 
 ```plaintext
 POST /listings HTTP/1.1
@@ -452,7 +448,7 @@ Content-Disposition: form-data; name=images
 --6o2knFse3p53ty9dmcQvWAIx1zInP11uCfbm--
 ```
 
-##### [PUT](#\_put)
+#### [PUT](#\_put)
 
 ```plaintext
 PUT /listings/2 HTTP/1.1
@@ -466,9 +462,9 @@ Content-Disposition: form-data; name=images
 --6o2knFse3p53ty9dmcQvWAIx1zInP11uCfbm--
 ```
 
-#### [Example response](#\_example_response_9)
+### [Example response](#\_example_response_9)
 
-##### [POST](#\_post_2)
+#### [POST](#\_post_2)
 
 ```plaintext
 HTTP/1.1 201 Created
@@ -490,7 +486,7 @@ Content-Length: 279
 }
 ```
 
-##### [PUT](#\_put_2)
+#### [PUT](#\_put_2)
 
 ```plaintext
 HTTP/1.1 201 Created
@@ -512,9 +508,9 @@ Content-Length: 286
 }
 ```
 
-#### [CURL request](#\_curl_request_9)
+### [CURL request](#\_curl_request_9)
 
-##### [POST](#\_post_3)
+#### [POST](#\_post_3)
 
 ```plaintext
 $ curl 'http://localhost:8080/listings' -i -X POST \
@@ -522,7 +518,7 @@ $ curl 'http://localhost:8080/listings' -i -X POST \
     -F 'images=)]'
 ```
 
-##### [POST](#\_post_4)
+#### [POST](#\_post_4)
 
 ```plaintext
 $ curl 'http://localhost:8080/listings/2' -i -X PUT \
@@ -530,7 +526,7 @@ $ curl 'http://localhost:8080/listings/2' -i -X PUT \
     -F 'images=)]'
 ```
 
-### [Suchfunktion](#suchfunktion)
+## [Suchfunktion](#suchfunktion)
 
 Anzeigen können mithilfe dieser Funktion gefiltert bzw. es kann nach einer gesucht werden.
 
@@ -547,11 +543,11 @@ Das kann mit mehreren Parametern getan werden:
 
 Geantwortet wird mit einer Liste aus Anzeigen.
 
-#### [Response codes](#\_response_codes_10)
+### [Response codes](#\_response_codes_10)
 
 * 200 OK
 
-#### [Request structure](#\_request_structure_10)
+### [Request structure](#\_request_structure_10)
 
 `GET /listings/search?+{queries}+`
 
@@ -561,7 +557,7 @@ Accept: application/json
 Host: localhost:8080
 ```
 
-#### [Example response](#\_example_response_10)
+### [Example response](#\_example_response_10)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -583,14 +579,14 @@ Content-Length: 283
 } ]
 ```
 
-#### [CURL request](#\_curl_request_10)
+### [CURL request](#\_curl_request_10)
 
 ```plaintext
 $ curl 'http://localhost:8080/listings/search?location=M%C3%BCnchen&searchString=Beschreibung' -i -X GET \
     -H 'Accept: application/json'
 ```
 
-### [Anzeige bearbeiten](#editlisting)
+## [Anzeige bearbeiten](#editlisting)
 
 Anzeigen können entweder mit `PUT` oder mit `PATCH` verändert werden.
 
@@ -600,14 +596,14 @@ Wird `PATCH` verwendet, kann auch nur ein einziger Parameter gesendet werden.
 
 Für `PUT` wird die selbe Syntax verwendet wie oben unter "Anzeige bearbeiten".
 
-#### [Response codes](#\_response_codes_11)
+### [Response codes](#\_response_codes_11)
 
 * 201 Created: Bei `PUT` wenn Anzeige-ID noch nicht existiert
 * 204 No Content
 * 401 Unauthorized: Token und/oder Passwort ist falsch
 * 404 Not Found: Anzeige wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_11)
+### [Request structure](#\_request_structure_11)
 
 `PATCH /listings/+{listing_id}+`
 
@@ -620,13 +616,13 @@ Content-Length: 79
 user_id=1&token=Fxb9JoPwo9RA7iq7YuVmJwnJgXlDR_Iqau4tThN6EPA%3D&title=PatchTitel
 ```
 
-#### [Example response](#\_example_response_11)
+### [Example response](#\_example_response_11)
 
 ```plaintext
 HTTP/1.1 204 No Content
 ```
 
-#### [CURL request](#\_curl_request_11)
+### [CURL request](#\_curl_request_11)
 
 ```plaintext
 $ curl 'http://localhost:8080/listings/1' -i -X PATCH \
@@ -641,7 +637,7 @@ Accept: application/json
 Host: localhost:8080
 ```
 
-#### [Example response](#\_example_response_12)
+### [Example response](#\_example_response_12)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -663,22 +659,22 @@ Content-Length: 283
 } ]
 ```
 
-#### [CURL request](#\_curl_request_12)
+### [CURL request](#\_curl_request_12)
 
 ```plaintext
 $ curl 'http://localhost:8080/listings/search?location=M%C3%BCnchen&searchString=Beschreibung' -i -X GET \
     -H 'Accept: application/json'
 ```
 
-### [Kategorien](#category)
+## [Kategorien](#category)
 
 Funktion wird verwendet zum Auflisten aller im Backend verfügbaren Kategorien, in die eine Anzeige sortiert werden kann.
 
-#### [Response codes](#\_response_codes_12)
+### [Response codes](#\_response_codes_12)
 
 * 200 OK
 
-#### [Request structure](#\_request_structure_12)
+### [Request structure](#\_request_structure_12)
 
 `GET /categories`
 
@@ -687,7 +683,7 @@ GET /categories HTTP/1.1
 Host: localhost:8080
 ```
 
-#### [Example response](#\_example_response_13)
+### [Example response](#\_example_response_13)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -697,21 +693,21 @@ Content-Length: 32
 [ "INFORMATIK", "MASCHINENBAU" ]
 ```
 
-#### [CURL request](#\_curl_request_13)
+### [CURL request](#\_curl_request_13)
 
 ```plaintext
 $ curl 'http://localhost:8080/categories' -i -X GET
 ```
 
-### [Alle Anzeigen auflisten](#alleAnzeigen)
+## [Alle Anzeigen auflisten](#alleAnzeigen)
 
 Gibt Liste aller im Backend verfügbaren Anzeigen zurück.
 
-#### [Response codes](#\_response_codes_13)
+### [Response codes](#\_response_codes_13)
 
 * 200 OK
 
-#### [Request structure](#\_request_structure_13)
+### [Request structure](#\_request_structure_13)
 
 `GET /listings`
 
@@ -721,7 +717,7 @@ Accept: application/json
 Host: localhost:8080
 ```
 
-#### [Example response](#\_example_response_14)
+### [Example response](#\_example_response_14)
 
 ```plaintext
 HTTP/1.1 200 OK
@@ -743,22 +739,22 @@ Content-Length: 283
 } ]
 ```
 
-#### [CURL request](#\_curl_request_14)
+### [CURL request](#\_curl_request_14)
 
 ```plaintext
 $ curl 'http://localhost:8080/listings' -i -X GET \
     -H 'Accept: application/json'
 ```
 
-### [Anzeige löschen](#delete-listing)
+## [Anzeige löschen](#delete-listing)
 
-#### [Response codes](#\_response_codes_14)
+### [Response codes](#\_response_codes_14)
 
 * 204 No Content
 * 401 Unauthorized: Token und/oder Passwort ist falsch
 * 404 Not Found: Anzeige wurde nicht gefunden
 
-#### [Request structure](#\_request_structure_14)
+### [Request structure](#\_request_structure_14)
 
 `DELETE /listings/+{listing_id}+`
 
@@ -771,13 +767,13 @@ Content-Length: 62
 user_id=1&token=IuRjv54SkaQS_0Uq57nTAwOzSJxKamJwORaDVvxT4jw%3D
 ```
 
-#### [Example response](#\_example_response_15)
+### [Example response](#\_example_response_15)
 
 ```plaintext
 HTTP/1.1 204 No Content
 ```
 
-#### [CURL request](#\_curl_request_15)
+### [CURL request](#\_curl_request_15)
 
 ```plaintext
 $ curl 'http://localhost:8080/listings/1' -i -X DELETE \
