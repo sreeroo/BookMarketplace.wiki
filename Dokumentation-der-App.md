@@ -41,7 +41,6 @@ Dieses MVP kann um folgende Funktionalitäten erweitert werden (festgelegt am [0
 
 * **Benutzerkonten**: Bessere Verwaltung und Übersicht der Anzeigen und Kontaktanfragen
   * _Bewerten von Benutzern_: Kann Betrug vorbeugen
-  * _Chatfunktion_: Erleichtert Kommunikation
   * _Statistik über alle veröffentlichen Anzeigen_
 * **Suchfunktion**:
   * _Standortbasierte Suche_
