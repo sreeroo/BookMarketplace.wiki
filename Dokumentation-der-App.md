@@ -89,7 +89,7 @@ Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm](uploads/dc797ce5317c82103fb4608278c1241d/aktivit_tsdiagramm.png)
+![aktivit_tsdiagramm__1_](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
 
 ## Frontend
 
