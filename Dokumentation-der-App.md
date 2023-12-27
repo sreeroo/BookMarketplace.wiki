@@ -89,7 +89,7 @@ Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm__1\_](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
+![aktivit_tsdiagramm__1\<span data-escaped-char\>\_\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
 
 ## Frontend
 
@@ -125,3 +125,64 @@ TODO
 ![Äquivalenzklassen_und_Tests_Benutzer](uploads/2d809571a17e7710daaa606ecd246dc3/%C3%84quivalenzklassen_und_Tests_Benutzer.png)
 
 **Äquivalenzklassen und Grenzfalltests für die Anzeigenrfunktion:**
+
+| Äquivalenzklassen |  |  |  |
+|-------------------|--|--|--|
+| Szenario | Richtige Eingabe | Flasche Parameter | Funktion nicht implementiert (Automatisch durch Spring implementiert) |
+| Result | HTTP Status-Code Success | HTTP Status-Code Error | HTTP-Status 501 – Not Implemented |
+|  |  |  |  |
+| Testfall | TC02 | TC01 |  |
+| Beschreibung | Erfolgreiches Erstellen einer Anzeige | Erstellen einer neuen Anzeigen mit ungültiger Nutzer ID |  |
+| Eingabe | Images = Liste von in Base64 formartierte Bilder, Title = Titel, Price = 29.99, Category = INFORMATIK, OffersDelivery = true, Description = Beschreibung, IsReserved = false, user_id = 1, Location = München, Contact = gregor@samsa.pl, Token = Token des Nutzers | Images = Liste von in Base64 formartierte Bilder, Title = Titel, Price = 29.99, Category = INFORMATIK, OffersDelivery = true, Description = Beschreibung, IsReserved = false, user_id = 2, Location = München, Contact = gregor@samsa.pl, Token = Token des Nutzers |  |
+| Erwartetes Ergebnis | HTTP Status 201 Anzeige | HTTP Status 401 |  |
+|  |  |  |  |
+|  | TC03 |  |  |
+|  | Rückgabe aller Anzeigen |  |  |
+|  | \- |  |  |
+|  | HTTP Status 200 Liste aller Anzeige |  |  |
+|  |  |  |  |
+|  | TC04 |  |  |
+|  | Rückgabe aller Anzeigen nach Suchfilter |  |  |
+|  | Location = München SearchString = Beschreibung |  |  |
+|  | HTTP Status 200 Liste aller Anzeige gemäß Parameter |  |  |
+|  |  |  |  |
+|  |  | TC05 |  |
+|  |  | Löschen einer Anzeige mit nicht existierender ID |  |
+|  |  | user_id = ID des Nutzers Token = Token des Nutzers |  |
+|  |  | HTTP Status 404 |  |
+|  |  |  |  |
+|  | TC07 | TC06 |  |
+|  | Löschen einer Anzeige | Löschen einer Anzeige mit nicht falscher User ID |  |
+|  | user_id = ID des Nutzers Token = Token des Nutzers | user_id = ID des Nutzers + 1 Token = Token des Nutzers |  |
+|  | HTTP Status 204 | HTTP Status 401 |  |
+|  |  |  |  |
+|  | TC09 | TC08 |  |
+|  | Post Request mit nicht existenten ID | Post Request mit falscher User ID |  |
+|  | ID = 2 Images = Liste von in Base64 formartierte Bilder, Title = Titel, Price = 29.99, Category = INFORMATIK, OffersDelivery = true, Description = Beschreibung, IsReserved = false, user_id = ID des Nutzers, Location = München, Contact = gregor@samsa.pl, Token = Token des Nutzers | ID = 1 Images = Liste von in Base64 formartierte Bilder, Title = Titel, Price = 29.99, Category = INFORMATIK, OffersDelivery = true, Description = Beschreibung, IsReserved = false, user_id = ID des Nutzers + 1, Location = München, Contact = gregor@samsa.pl, Token = Token des Nutzers |  |
+|  | HTTP Status 201 | HTTP Status 401 |  |
+|  |  |  |  |
+|  | TC10 |  |  |
+|  | Post Request mit existenten ID |  |  |
+|  | ID = 1 Images = Liste von in Base64 formartierte Bilder, Title = Titel, Price = 29.99, Category = INFORMATIK, OffersDelivery = true, Description = Beschreibung, IsReserved = false, user_id = ID des Nutzers, Location = München, Contact = gregor@samsa.pl, Token = Token des Nutzers |  |  |
+|  | HTTP Status 204 |  |  |
+|  |  |  |  |
+|  |  | TC11 |  |
+|  |  | Patch Request mit nicht existierenden ID |  |
+|  |  | ID = 2 user_id = ID des Nutzers Token = Token des Nutzers Title = PatchTitel |  |
+|  |  | HTTP Status 404 |  |
+|  |  |  |  |
+|  |  | TC12 |  |
+|  |  | Patch Request mit nicht ungültiger User ID |  |
+|  |  | ID = 1 user_id = ID des Nutzers + 1 Token = Token des Nutzers Title = PatchTitel |  |
+|  |  | HTTP Status 401 |  |
+|  |  |  |  |
+|  | TC13 |  |  |
+|  | Patch Request mit existenten ID |  |  |
+|  | ID = 1 user_id = ID des Nutzers Token = Token des Nutzers Title = PatchTitel |  |  |
+|  | HTTP Status 204 |  |  |
+|  |  |  |  |
+|  | TC14 |  |  |
+|  | Rückabe aller Kategorien |  |  |
+|  | \- |  |  |
+|  | HTTP Status 200 Liste aller Kategorien |  |  |
+
