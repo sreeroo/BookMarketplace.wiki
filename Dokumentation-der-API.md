@@ -43,7 +43,7 @@ Host: localhost:8080
 
 ### [Example response](#\_example_response)
 
-#### [public](#\_public_2)
+#### [private](#\_public_2)
 
 ```http
 HTTP/1.1 200 OK
@@ -59,7 +59,7 @@ Content-Length: 124
 }
 ```
 
-#### [private](#\_private_2)
+#### [public](#\_private_2)
 
 ```http
 HTTP/1.1 200 OK
