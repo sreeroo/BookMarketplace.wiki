@@ -95,11 +95,15 @@ Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm__1\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\_\</span\>\</span\>\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
+![aktivit_tsdiagramm__1\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\_\</span\>\</span\>\</span\>\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
 
 ## Frontend
 
-TODO
+**Grundaufbau Frontend:**
+
+* **`Backend`**: Genutzt wird ein HTTPClient, der von abstrahierten Klassen `UserAPI` und `ListingAPI` verwendet wird, um mit dem Backend zu kommunizieren. Klassen `User` und `Listing` bilden zugehörige Backend-Klassen ab.
+* **`AppState`**: Der AppState definiert weiter den aktuellen Status der Anwendung. Z.B. ob ein Nutzer eingeloggt ist, welches Listing aktuell betrachtet wird etc.
+* **`Darstellung`**: Der restliche Code dient zur Darstellung und Interaktion mit Nutzereingaben.
 
 ## Backend
 
