@@ -71,6 +71,12 @@ Zur Kommunikation zwischen Frontend und Backend wird eine REST-API verwendet.
 
 Diese ist aufgrund des Umfangs auf einer eigenen Seite angesiedelt: [Dokumentation der API](Dokumentation-der-API)
 
+## Kontextdiagramm
+
+![kontextdiagramm.drawio.png](uploads/35598441c68879b2434e8c7f76bb7fe5/kontextdiagramm.drawio.png)
+
+(aufgrund von mermaid sieht dieses Diagramm "missraten" aus)
+
 # UML
 
 ## Stateübergreifend
@@ -89,7 +95,7 @@ Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm__1\<span data-escaped-char\>\_\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
+![aktivit_tsdiagramm__1\<span data-escaped-char\>\<span data-escaped-char\>\_\</span\>\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
 
 ## Frontend
 
