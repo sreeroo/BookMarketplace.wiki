@@ -95,7 +95,7 @@ Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm__1\<span data-escaped-char\>\<span data-escaped-char\>\_\</span\>\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
+![aktivit_tsdiagramm__1\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\_\</span\>\</span\>\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
 
 ## Frontend
 
@@ -122,7 +122,7 @@ TODO: UML generieren
 
 ## Frontend
 
-TODO
+![äquivalenzklassen frontend.png](uploads/6ce2455a18e5e883a3838d9d57e4fb17/%C3%A4quivalenzklassen_frontend.png)
 
 ## Backend
 
@@ -130,7 +130,7 @@ TODO
 
 ![Äquivalenzklassen_und_Tests_Benutzer](uploads/2d809571a17e7710daaa606ecd246dc3/%C3%84quivalenzklassen_und_Tests_Benutzer.png)
 
-**Äquivalenzklassen und Grenzfalltests für die Anzeigenrfunktion:**
+**Äquivalenzklassen und Grenzfalltests für die Anzeigenfunktion:**
 
 | Äquivalenzklassen |  |  |  |
 |-------------------|--|--|--|
