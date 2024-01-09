@@ -33,6 +33,8 @@ Nachdem der Artikel verkauft wurde, löscht der Verkäufer selbstständig die An
 
 Die App soll explizit nicht als Verkaufsportal mit Zahlungsmöglichkeiten, etc. fungieren, sondern lediglich ein Ort sein, über den Verkäufer und Käufer in Kontakt treten können.
 
+Stakeholder für dieses Projekt sind einerseits die Entwickler, die ein möglichst nützliches Produkt liefern wollen, und eventuell die Vertreter der Hochschule, die dieses Projekt fördern, unterstützen und bewerben.
+
 ## MVP
 
 Das Minimum Viable Project besteht in diesem Fall aus der Möglichkeit, Anzeigen zu erstellen, zu bearbeiten und zu löschen. Außerdem muss eine (Freitext-)Suchfunktion implementiert werden, mit der potenzielle Käufer nach einem Buch suchen können.
