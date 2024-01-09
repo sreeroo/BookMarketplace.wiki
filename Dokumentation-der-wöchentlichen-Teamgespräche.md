@@ -101,7 +101,7 @@ Es herrscht eine allgemeine Vorfreude auf das Endprodukt sowie Weihnachten. Wir 
 
 * login Prozesse funktionieren sowie basic listing Operationen (backend sowie frontend sowie verbunden)
 * Test müssen noch hinzugefügt werden (sowie die restlich geforderten Geschichten für die Abnahme)
-* heute ist alles super 🎶🎵
+* heute ist alles super :notes::musical_note:
 
 # 19.12.2023
 
@@ -109,4 +109,13 @@ Zukünftiger Termin
 
 # 09.01.2024
 
-Zukünftiger Termin
+## Retro
+
+* alle noch ein wenig durcheinander, da 2024 rückwärts geschrieben mit 42 anfängt
+* Kommunikation hat zum Großteil auch in den Ferien funktioniert
+
+## derweiliger Stand
+
+* Tets sind zum Großteil fertig (auch Frontend dokumentiert)
+* UI Änderungen (Verbesserungen)
+* Kategorien werden nun vom Backend gefetcht
