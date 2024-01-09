@@ -4,12 +4,6 @@
 
 <details>
 <summary>
-[Benutzeranleitung](benutzeranleitung)
-</summary>
-</details>
-
-<details>
-<summary>
 [Dokumentation der App](dokumentation%20der%20app)
 </summary>
 
