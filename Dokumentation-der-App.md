@@ -97,7 +97,7 @@ Grafik zum bearbeiten: https://go.gliffy.com/go/share/sqtj3cc974w86a8qws38
 
 Grafik zum bearbeiten: https://go.gliffy.com/go/share/swfl5ccqbs8oobklxdtc
 
-![aktivit_tsdiagramm__1\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\_\</span\>\</span\>\</span\>\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
+![aktivit_tsdiagramm__1\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\<span data-escaped-char\>\_\</span\>\</span\>\</span\>\</span\>\</span\>](uploads/7998f0587633ae08cf82e9a9bee57f9e/aktivit_tsdiagramm__1_.png)
 
 ## Frontend
 
@@ -128,7 +128,11 @@ TODO: UML generieren
 
 ## Frontend
 
-![äquivalenzklassen frontend.png](uploads/6ce2455a18e5e883a3838d9d57e4fb17/%C3%A4quivalenzklassen_frontend.png)
+Unit Tests
+
+![äquivalenzklassen frontend.png](uploads/6ce2455a18e5e883a3838d9d57e4fb17/%C3%A4quivalenzklassen_frontend.png)Widget Tests
+
+![Screenshot 2024-01-09 153212.png](uploads/92c515406f7733b92ead165a88527516/Screenshot_2024-01-09_153212.png)
 
 ## Backend
 
