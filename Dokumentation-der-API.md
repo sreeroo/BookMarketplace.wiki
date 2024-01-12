@@ -30,15 +30,9 @@ Host: localhost:8080
 #### [private](#\_private)
 
 ```http
-GET /users/10 HTTP/1.1
-Content-Type: application/json
+GET /users/10?token=LbA-gqaLvsIaOPmR_5JhV8ZMRHbcvCLMA4a29hfo7Fc= HTTP/1.1
 Accept: application/json
-Content-Length: 64
 Host: localhost:8080
-
-{
-  "token" : "LbA-gqaLvsIaOPmR_5JhV8ZMRHbcvCLMA4a29hfo7Fc="
-}
 ```
 
 ### [Example response](#\_example_response)
